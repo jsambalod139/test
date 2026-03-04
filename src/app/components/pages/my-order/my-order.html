@@ -1,0 +1,61 @@
+<h2>My Order</h2>
+
+<input type="text" placeholder="Product" [(ngModel)]="form.product">
+<input type="number" placeholder="Quantity" [(ngModel)]="form.qty">
+
+<button (click)="save()">
+{{editId ? 'Update':'Add Order'}}
+</button>
+
+<table>
+
+<tr>
+<th>Product</th>
+<th>Qty</th>
+<th>Action</th>
+</tr>
+
+<tr *ngFor="let o of orders">
+
+<td>{{o.product}}</td>
+<td>{{o.qty}}</td>
+
+<td>
+<button (click)="edit(o)">Edit</button>
+<button (click)="delete(o.id)">Delete</button>
+<button (click)="complete(o)">Complete</button>
+</td>
+
+</tr>
+
+</table><h2>My Order</h2>
+
+<input type="text" placeholder="Product" [(ngModel)]="form.product">
+<input type="number" placeholder="Quantity" [(ngModel)]="form.qty">
+
+<button (click)="save()">
+{{editId ? 'Update':'Add Order'}}
+</button>
+
+<table>
+
+<tr>
+<th>Product</th>
+<th>Qty</th>
+<th>Action</th>
+</tr>
+
+<tr *ngFor="let o of orders">
+
+<td>{{o.product}}</td>
+<td>{{o.qty}}</td>
+
+<td>
+<button (click)="edit(o)">Edit</button>
+<button (click)="delete(o.id)">Delete</button>
+<button (click)="complete(o)">Complete</button>
+</td>
+
+</tr>
+
+</table>

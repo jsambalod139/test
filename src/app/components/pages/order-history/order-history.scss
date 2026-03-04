@@ -1,0 +1,32 @@
+h2{
+  margin-bottom:20px;
+}
+
+table{
+  width:100%;
+  border-collapse:collapse;
+}
+
+th{
+  background:#2f4f6f;
+  color:white;
+  padding:10px;
+}
+
+td{
+  padding:10px;
+  border-bottom:1px solid #ddd;
+}
+
+button{
+  padding:5px 10px;
+  border:none;
+  border-radius:4px;
+  background:#dc3545;
+  color:white;
+  cursor:pointer;
+}
+
+button:hover{
+  background:#b02a37;
+}

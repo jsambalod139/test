@@ -1,0 +1,31 @@
+.dashboard-topbar{
+    background-color: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px;
+    box-shadow: 0 0 5px 3px rgba(0,0,0,0.1);
+}
+
+.topbar-actions{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+span {
+    cursor: pointer;
+    color: #f0f0f0;
+    background-color: rgb(202, 34, 34);
+    border-radius: 10px;
+    transition: color 0.3s ease;
+    padding: 10px 0.5rem;
+    transition: 0.5s ease;
+}
+
+span:hover {
+    padding: 10px 1rem;
+    background-color: rgb(255, 0, 0);
+    color: rgb(255, 255, 255);
+}

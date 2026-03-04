@@ -1,0 +1,43 @@
+<h2>Order History</h2>
+
+<table>
+
+<tr>
+<th>Product</th>
+<th>Qty</th>
+<th>Action</th>
+</tr>
+
+<tr *ngFor="let h of history">
+
+<td>{{h.product}}</td>
+<td>{{h.qty}}</td>
+
+<td>
+<button (click)="delete(h.id)">Delete</button>
+</td>
+
+</tr>
+
+</table><h2>Order History</h2>
+
+<table>
+
+<tr>
+<th>Product</th>
+<th>Qty</th>
+<th>Action</th>
+</tr>
+
+<tr *ngFor="let h of history">
+
+<td>{{h.product}}</td>
+<td>{{h.qty}}</td>
+
+<td>
+<button (click)="delete(h.id)">Delete</button>
+</td>
+
+</tr>
+
+</table>

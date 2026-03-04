@@ -1,0 +1,61 @@
+h2{
+  margin-bottom:20px;
+}
+
+input{
+  padding:8px;
+  margin-right:10px;
+  border:1px solid #ccc;
+  border-radius:4px;
+}
+
+button{
+  padding:8px 15px;
+  border:none;
+  border-radius:4px;
+  cursor:pointer;
+}
+
+button:first-of-type{
+  background:#28a745;
+  color:white;
+}
+
+button:hover{
+  opacity:0.9;
+}
+
+table{
+  margin-top:20px;
+  width:100%;
+  border-collapse:collapse;
+}
+
+th{
+  background:#2f4f6f;
+  color:white;
+  padding:10px;
+}
+
+td{
+  padding:10px;
+  border-bottom:1px solid #ddd;
+}
+
+td button{
+  margin-right:5px;
+}
+
+td button:nth-child(1){
+  background:#ffc107;
+}
+
+td button:nth-child(2){
+  background:#dc3545;
+  color:white;
+}
+
+td button:nth-child(3){
+  background:#007bff;
+  color:white;
+}

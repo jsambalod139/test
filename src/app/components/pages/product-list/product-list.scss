@@ -1,0 +1,62 @@
+
+h2{
+  margin-bottom:20px;
+}
+
+.form{
+  display:flex;
+  gap:10px;
+  margin-bottom:20px;
+}
+
+.form input{
+  padding:8px;
+  border:1px solid #ccc;
+  border-radius:4px;
+}
+
+.form button{
+  background:#2d6cdf;
+  color:white;
+  border:none;
+  padding:8px 15px;
+  border-radius:4px;
+  cursor:pointer;
+}
+
+.form button:hover{
+  background:#1b4fb3;
+}
+
+table{
+  width:100%;
+  border-collapse:collapse;
+}
+
+th{
+  background:#2f4f6f;
+  color:white;
+  padding:10px;
+}
+
+td{
+  padding:10px;
+  border-bottom:1px solid #ddd;
+}
+
+button{
+  margin-right:5px;
+  padding:5px 10px;
+  border:none;
+  border-radius:4px;
+  cursor:pointer;
+}
+
+button:nth-child(1){
+  background:#ffc107;
+}
+
+button:nth-child(2){
+  background:#dc3545;
+  color:white;
+}

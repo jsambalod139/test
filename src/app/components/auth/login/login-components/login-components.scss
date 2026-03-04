@@ -1,0 +1,115 @@
+.login-container{
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background:linear-gradient(to bottom, #f9f8ff, #ffffff);
+    background: url('/assets/images/BG.jpg') no-repeat center center fixed;
+    }
+
+    .login-card{
+        width: 400px;
+        padding: 15px;
+        height: 350px;
+        background-color: white;
+        box-shadow: 0 0 5px 3px rgb(0,0,0,0.5);
+        border-radius: 3px;
+        }
+
+        h1{
+            text-align: center;
+            margin: 15px 15px;
+            font-size: 25px;
+            font-weight:700;
+            margin-top: 10px;
+
+        
+        }
+
+        form{
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            }
+
+        .form-group{
+            display: flex;
+            flex-direction: column;
+            gap: 0.6rem;
+        }
+
+            label{
+                position: relative;
+                bottom: -1.5rem;
+                margin-left: 5px;
+                color: black;
+                font-weight: bold;
+                font-size: 15px;
+            }
+
+            input{
+                position: relative;
+                bottom: -17px;
+                margin-left: 3px;
+                width: 370px;
+                padding: 10px;
+                border: 1px solid #bdc3c7;
+                border-radius: 3px;
+                font-size: 1rem;
+                box-shadow: 0 0 5px rgba(102,126,234,0.3);
+                
+            }
+            
+            .btn-custom{
+                margin-top: 1.5rem;
+                padding: 12px;
+                width: 390px;
+                margin-left: 4px;
+                border-radius: 3px;
+                border: none;
+                cursor: pointer;
+                background: rgb(33, 60, 95);
+                color: white;
+                font-weight: bold;
+                font-size: 15px;
+                transition: 0.3s;
+            }
+
+            .btn-custom:hover{
+                background-color: #4090f2  
+                
+            }
+
+            .forgot{
+                position: relative;
+                right: -295px;
+                text-decoration: none;
+                font-size: 13px;
+                color: rgb(24,24,24);
+                font-weight:bold ;
+                transition: 0.5;
+            }
+
+            .forgot:hover{
+                color: #4090f2;
+            }
+
+
+
+
+            
+                
+
+          
+            
+
+            
+
+
+
+
+            
+            
+
+
